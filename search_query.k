@@ -1,7 +1,7 @@
 namespace search_query;
 
 import std;
-import .internal.core;
+import .internal.search_query_core;
 
 struct ParsedQuery {
     ok:       bool = false,
@@ -25,7 +25,7 @@ fn parse_query(expr: const u8[:]) -> ParsedQuery {
     for i in 0..(expr.len + 1) {
         if i == expr.len || expr[i] == 32 {
             if i > start {
-                let kind = core::classify_token(expr[start..i]);
+                let kind = search_query_core::classify_token(expr[start..i]);
                 if kind == 0 {
                     return ParsedQuery { ok: false, rc: 1, .. };
                 }
