@@ -1,6 +1,6 @@
 # k-search-query
 
-K0706 · 搜索表达式解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0706 · 搜索表达式解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 布尔搜索表达式解析器，识别必选(+term)、排除(-term)与可选词项，拒绝空查询、裸前缀与纯排除无正向词查询。
 
@@ -11,7 +11,7 @@ K0706 · 搜索表达式解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_query;`：
 
 ```sh
-k add kense-labs/k-search-query --version "^0.1.0"
+k add kense-labs/k-search-query --version "^0.1.1"
 k lock
 k audit
 ```
