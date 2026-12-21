@@ -11,13 +11,13 @@ struct ParsedQuery {
     must_not: i64  = 0,
 }
 
-fn query_diagnostic(rc: i64) -> const u8[:] {
+inline fn query_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "malformed query operator token"; }
     return "query requires at least one positive clause";
 }
 
-fn parse_query(expr: const u8[:]) -> ParsedQuery {
+inline fn parse_query(expr: const u8[:]) -> ParsedQuery {
     var must:     i64 = 0;
     var should:   i64 = 0;
     var must_not: i64 = 0;
